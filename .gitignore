@@ -1,0 +1,20 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+build/
+
+# Generated UniFFI bindings / frameworks
+*.xcframework/
+generated/
+
+# Secrets (APNs keys, env files)
+*.p8
+.env
